@@ -1,0 +1,11 @@
+E:\CS_project\Lab2\1150080037\1150080037\bin\Debug\1150080037.exe.config
+E:\CS_project\Lab2\1150080037\1150080037\bin\Debug\1150080037.exe
+E:\CS_project\Lab2\1150080037\1150080037\bin\Debug\1150080037.pdb
+E:\CS_project\Lab2\1150080037\1150080037\obj\Debug\1150080037.csproj.AssemblyReference.cache
+E:\CS_project\Lab2\1150080037\1150080037\obj\Debug\_1150080037.Form1.resources
+E:\CS_project\Lab2\1150080037\1150080037\obj\Debug\_1150080037.Properties.Resources.resources
+E:\CS_project\Lab2\1150080037\1150080037\obj\Debug\1150080037.csproj.GenerateResource.cache
+E:\CS_project\Lab2\1150080037\1150080037\obj\Debug\1150080037.csproj.CoreCompileInputs.cache
+E:\CS_project\Lab2\1150080037\1150080037\obj\Debug\1150080037.exe
+E:\CS_project\Lab2\1150080037\1150080037\obj\Debug\1150080037.pdb
+E:\CS_project\Lab2\1150080037\1150080037\obj\Debug\1150080037.exe.config
